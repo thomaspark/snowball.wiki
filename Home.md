@@ -1,6 +1,4 @@
-Welcome to the snowball wiki!
+Snowball is a WordPress plugin for expressive and interactive storytelling on the web. It is brought to you by the [openHTML team](http://openhtml.org) at Drexel University.
 
-
-If you have trouble installing gulp with it saying gulp not found,
-Check out this link:
-http://stackoverflow.com/questions/25090452/gulp-command-not-found-after-install
+* [About](http://snowball.openhtml.org)
+* [Setup](https://github.com/thomaspark/snowball/wiki/Setup)
