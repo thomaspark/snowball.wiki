@@ -40,7 +40,7 @@ Minify just the CodeMirror library:
 
 To install Snowball as a WordPress plugin, you must zip the project directory and upload to WordPress. 
 
-Zip Snowball:
+Zip Snowball with only essential files:
 
     gulp zip
 
