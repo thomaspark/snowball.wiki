@@ -32,7 +32,7 @@ Minify the CSS and JS in the CodeMirror and Fixed Sticky libraries:
 
     gulp minify-libraries
 
-Minify just the Codemirror library:
+Minify just the CodeMirror library:
 
     gulp minify-codemirror
 
