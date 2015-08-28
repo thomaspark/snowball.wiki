@@ -25,6 +25,11 @@ Snowball Blocks
 
 Wordpress Themes
 ---------------------------------
+An example page that is created to test the themes is a snowball article that contains:
+* one of every block
+* an additional Splash block with an image and parallax, this is the first block of the page.
+
+### Testing the Themes
 * Check if the main navbars and footer has no problems and is styled correctly.
 
 * Check if there are conflicting styles, especially anything with h1 or h2 tags.
