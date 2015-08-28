@@ -1,4 +1,4 @@
-Testing the Snowball Admin page
+Snowball Admin page
 ---------------------------------
 * Check if the all the blocks can be added to the page
 
@@ -8,7 +8,7 @@ Testing the Snowball Admin page
 
 
 
-Testing Blocks
+Snowball Blocks
 ---------------------------------
 * When testing the Splash Block
 	* Test with changing the text
@@ -23,7 +23,7 @@ Testing Blocks
 
 
 
-Testing Themes
+Wordpress Themes
 ---------------------------------
 * Check if the main navbars and footer has no problems and is styled correctly.
 
