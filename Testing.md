@@ -10,6 +10,9 @@ Snowball Admin page
 
 Snowball Blocks
 ---------------------------------
+To test the blocks, try to follow this guide and test more if you would like or need to.
+Also when testing themes, testing the blocks like this would is important to do.
+
 * When testing the Splash Block
 	* Test with changing the text
 	* Test with using colored background
@@ -18,6 +21,12 @@ Snowball Blocks
 
 * When testing the sidenote
 	* Ensure positioning is correct
+* Testing the html, text, and sidenote block
+        * Add enough text in it to make it full
+        * Using lorems ipsum text
+
+* Testing the Columns block
+        * Test with having at 2 or 3 columns.
 
 * Check each style of the quote blocks and see if it works.
 
