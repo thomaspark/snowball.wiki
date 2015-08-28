@@ -1,6 +1,3 @@
-Testing Plan
-=================================
-
 Testing the Snowball Admin page
 ---------------------------------
 * Check if the all the blocks can be added to the page
