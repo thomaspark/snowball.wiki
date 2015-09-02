@@ -1,3 +1,5 @@
+Remember outside plugins or themes can potentially cause issues as well.
+
 Snowball Admin page
 ---------------------------------
 * Check if the all the blocks can be added to the page
@@ -57,3 +59,7 @@ An example page that is created to test the themes is a snowball article that co
 
 
 
+Wordpress Plugins
+---------------------------------
+* Know which plugins you have installed on Wordpress, other than Snowball.
+* If a certain issue happens on all or most themes or block types, than go through your plugins and see which one may have caused it.
