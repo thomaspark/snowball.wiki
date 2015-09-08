@@ -2,8 +2,8 @@
 These instructions are for setting up the development environment for Snowball.
 * If you are reading this, I'm assuming you have git installed. 
    * If you don't, please install git.
-* Once you have that, git clone this repository to where you want it, but I really recommend to put it where your Wordpress plugins directory is located.
-   * The approximate location /path/to/wordpress/wp-content/plugins/
+* Once you have that, git clone this repository.
+   * To test this plugin and develop at the same time, I recommend putting this repository into the Wordpress plugins directory, which is located in: /path/to/wordpress/wp-content/plugins/
 
 ## Installing Dependencies
 
