@@ -22,7 +22,7 @@ Watch and minify files:
 
     gulp
 
-###Commands that can be run individually without needing to be watched
+#### Commands that can be run individually without needing to be watched
 
 Minify just the CSS files:
 
