@@ -2,7 +2,7 @@ These instructions are for setting up the development environment for Snowball.
 
 ## Installing Dependencies
 
-You must have npm (Node Package Manager) installed, which is part of Node.js. Check out https://nodejs.org to install Node.js.
+You must have npm (Node Package Manager) installed, which is part of Node.js. You can install from (here)[https://nodejs.org].
 
 Install all dependencies:
 
