@@ -8,7 +8,7 @@ To install all the dependencies needed:
 
     npm install
 
-If you might be missing some new additional packages, use this command:
+Or if you might be missing some new additional packages, use this command:
 
     npm update
 
