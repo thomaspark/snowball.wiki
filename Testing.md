@@ -8,14 +8,14 @@ Snowball Admin page
 	* are functional
 	* looks proper
 
-### Saving
+#### Saving
 * Check if the Preview creates an article from the blocks that are exist on the current Admin page.
 
 * Check if the Update/Publish button saves the article.
 
 * Check the status of the article for Draft and Pending Review.
 
-### Deletion
+#### Deletion
 * Check if articles can be deleted properly.
 
 * Check if blocks can be removed properly.
