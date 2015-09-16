@@ -15,4 +15,4 @@ To create a module you require **four** files:
 * `template.html`
 * `admin.json`
 
-![](http://snowball.openhtml.org/wp-content/uploads/2015/09/snowball-hierarchy.png)
+![Notice the file structure](http://snowball.openhtml.org/wp-content/uploads/2015/09/snowball-hierarchy.png)
