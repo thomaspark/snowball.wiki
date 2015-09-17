@@ -8,7 +8,7 @@ For the sake of clarity:
 * The **User** is the person using Snowball to create the webpage.
 * And the **Viewer** is someone who visits our users website.
 
-## The Files
+# The Files
 To create a module you require **four** files:
 * `admin.html`
 * `admin.js`
@@ -85,3 +85,7 @@ The `admin.json` file is where you add the META properties your module. The data
 * `iconClasses`: These are the font classes for the button bar Icon. These should be font-awesome classes.
 * `name`: This is the name of your module. (Preferably one word)
 * `tags`: These are the categories your module falls under. For ex. Image has basic and media since it falls under both of those categories.
+
+
+# Things To Remember
+* The [gulp](https://github.com/thomaspark/snowball/wiki/Setup#running-gulp) task should be running while you're developing. If `gulp` is not running you will not be able to test and your script will not be added to the webpage.
