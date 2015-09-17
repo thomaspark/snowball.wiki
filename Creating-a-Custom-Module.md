@@ -30,8 +30,6 @@ The `admin.html` file is where you create everything the user will interact with
 * The `data-target` attribute is what is responsible for displaying content in the preview.
 * The `data-target` attribute is usually applied to `<input>` tags to move there content from the admin side to the template side.
 * Only the contents of `<input>` fields are saved to re-create the GUI on page-load again. Everything else in the GUI is gathered from the `admin.html` file. Anything added to the `admin.html` using JS will not be saved and therefore not rendered on the next page-load.
-* Ideal indentation is two spaces.
-* Class names should be hyphenated and not in Camel Case. (Ideally)
   
   
   
@@ -88,4 +86,4 @@ The `admin.json` file is where you add the META properties your module. The data
 
 
 # Things To Remember
-* The [gulp](https://github.com/thomaspark/snowball/wiki/Setup#running-gulp) task should be running while you're developing. If `gulp` is not running you will not be able to test and your script will not be added to the webpage.
+* The [gulp](https://github.com/thomaspark/snowball/wiki/Setup#running-gulp) task should be running while you're developing. If `gulp` is not running you will not be able to test your progress and your script will not be added to the webpage.
