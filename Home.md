@@ -2,3 +2,4 @@ Snowball is a WordPress plugin that makes it possible for anyone to create immer
 
 * [About](http://snowball.openhtml.org)
 * [Setup](https://github.com/thomaspark/snowball/wiki/Setup)
+* [Create a Custom Module](https://github.com/thomaspark/snowball/wiki/Creating-a-Custom-Module)
