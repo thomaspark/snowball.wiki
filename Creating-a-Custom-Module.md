@@ -1,5 +1,3 @@
-# Create a Custom Module
-
 Snowball has a modular architecture for handling many different content types. In addition to [20+ native modules](http://snowball.openhtml.org/snowball/documentation/), Snowball supports custom modules.
 
 ## The Files
