@@ -2,7 +2,7 @@ Administrators can create a custom template that's applied Snowball articles ins
 
 * Copy the template at `/wp-content/plugins/snowball/inc/snowball-template-theme.php` and move it to `/wp-uploads/snowball/`. If `/wp-uploads/` doesn't have a `snowball` folder yet, create it first. The file must stay named `snowball-template-theme.php`.
 
-* Modify the template. It's recommended that you don't change the core of this file, but you may wish to add your own header and footer. You can also add custom stylesheets and scripts. If the file you wish to reference is also located in `wp-uploads/snowball/`, you can link to it with the following line of code:
+* Modify the template. It's recommended that you don't change the core of this file, but you may wish to add your own header and footer. You can also add custom stylesheets and scripts, or remove `snowball-theme.min.css`. If the file you wish to add is also located in `wp-uploads/snowball/`, you can link to it with the following lines of code:
 
     ```
     <link rel="stylesheet" href="<?php echo wp_upload_dir()['baseurl']; ?>/snowball/custom.css">
