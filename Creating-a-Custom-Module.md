@@ -24,8 +24,6 @@ This file defines the metadata for the custom module.
 * `iconClasses`: Font Awesome class for the module's icon in the toolbar.
 * `tags`: Space-separated list of categories that the module will be filtered by in the toolbar (basic, media, social, data, meta). Custom modules will automatically have a "custom" category as well.
 
-![](http://snowball.openhtml.org/wp-content/uploads/2015/09/adminJSON.png)
-
 ## admin.html
 
 This file is where you create the admin interface for your module.
@@ -33,8 +31,6 @@ This file is where you create the admin interface for your module.
 * The root element should be a `<form>` element.
 * The values of `<input>` and `<textarea>` elements are automatically saved to the database.
 * Use the `data-target` attribute to define where the value of an `<input>` or `<textarea>` is printed in `template.html`.
-
-![](http://snowball.openhtml.org/wp-content/uploads/2015/09/snowball-hierarchy.png)
 
 ## admin.js
 
@@ -56,8 +52,6 @@ $('#snowball-main').on('click', '.snowball-block-custom', function()...
 
 * For dynamically generated data, store the value in an `<input type="hidden">` element to save its state and use it in the module's template.
 
-![](http://snowball.openhtml.org/wp-content/uploads/2015/09/adminJS.png)
-
 ## template.html
 
 This file is used to generated the module's output based on the values set in the admin interface.
@@ -66,8 +60,6 @@ This file is used to generated the module's output based on the values set in th
 * The `<section>` element should have two classes: `snowball-block` and `snowball-block-[name_of_your_module]`.
 * To output the value of any `<input>` or `<textarea>` found in `admin.html`, wrap its `data-target` value in `{{` and `}}`. For example, the value of a `<input type="text" data-target="size"> can be outputted using `{{size}}`.
 * Any styles used for module's output should be added in a `<style scoped>` element.
-
-![](http://snowball.openhtml.org/wp-content/uploads/2015/09/templateHTML.png)
 
 ## template.js
 
